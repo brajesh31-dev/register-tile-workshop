@@ -1,0 +1,14 @@
+name: Tile permutation discrepancy
+description: Report a bounded legal move or parity issue
+body:
+  - type: textarea
+    attributes:
+      label: Board arrangement and attempted tile
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Independently expected board and actual receipt
+      description: Use only the original fictional puzzle.
+    validations:
+      required: true
