@@ -1,0 +1,16 @@
+name: Register tile interaction
+description: Report a reproducible local sliding puzzle problem
+body:
+  - type: textarea
+    attributes:
+      label: Original plate, tile and steps
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Observed and expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and viewport
