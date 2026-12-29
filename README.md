@@ -82,6 +82,12 @@ The official [Global Game Jam history](https://globalgamejam.org/history/) lists
 
 The three original SVG print plates were separately authored. Each has a distinctive simple geometric composition and deliberately blank bottom-right well. Native SVG tile viewBoxes show the corresponding fixed original fragment while CSS positions the same native button in its current grid slot. No photo, audio, music, external font, protected imagery or actual printing record is bundled. The complete target and fragments are both based on the same original source, not real clients or physical restoration methods.
 
+## Verified hosted source preview
+
+The initial reviewed source commit `2f29a090f089585c3c57668fc44f964de3d4d7ee` passed [Pages and browser verification](https://github.com/brajesh31-dev/register-tile-workshop/actions/runs/52425964789) and [CodeQL](https://github.com/brajesh31-dev/register-tile-workshop/actions/runs/52425965118). The public [workshop](https://brajesh31-dev.github.io/register-tile-workshop/) was independently exercised through its visible native interface: an illegal tile attempt left the initial four correct tiles, zero slides and four legal moves unchanged; keyboard activation performed a legal slide. A six-slide constructive play-through aligned all eight numbered fragments, locked the native tiles and focused Undo. Undo and Reset restored actual board states; the separate Offset Fold starting position was also checked. See [the exact observed receipts](docs/TESTING.md#observed-hosted-and-public-native-checks). No minimum-move claim is made.
+
+The initial repository review observed zero open alerts across four GitHub security categories, main only, no open PRs/issues, and the configured site, sixteen topics, Discussions and automatic branch cleanup. Broad public byte-by-byte HTTP and deployed custom404 checks remain deferred. This evidence describes the initial source verification, not a new distribution grant.
+
 ## Project guides
 
 - [Exact permutation model and independent exhaustive BFS](docs/MODEL.md)
